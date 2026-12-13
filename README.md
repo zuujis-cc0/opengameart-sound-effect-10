@@ -53,12 +53,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <b><a href="wind-whoosh-loop">wind whoosh loop</a></b><br><sub>by SketchMan3 · <a href="https://opengameart.org/content/wind-whoosh-loop">source</a></sub> | <b><a href="witch-cackle">Witch Cackle</a></b><br><sub>by AntumDeluge · <a href="https://opengameart.org/content/witch-cackle">source</a></sub> | <b><a href="yak-imitation">Yak Imitation</a></b><br><sub>by AntumDeluge · <a href="https://opengameart.org/content/yak-imitation">source</a></sub> | <b><a href="zombie-moans">Zombie moans</a></b><br><sub>by Darsycho · <a href="https://opengameart.org/content/zombie-moans">source</a></sub> |
 | <a href="zombie-news-in-radio"><img src="previews/zombie-news-in-radio.jpg" width="160" alt="Zombie news in Radio"></a><br><b><a href="zombie-news-in-radio">Zombie news in Radio</a></b><br><sub>by zisongbr · <a href="https://opengameart.org/content/zombie-news-in-radio">source</a></sub> | <b><a href="zombie-skeleton-monster-voice-effects">Zombie / Skeleton / Monster Voice Effects</a></b><br><sub>by ArcadeParty · <a href="https://opengameart.org/content/zombie-skeleton-monster-voice-effects">source</a></sub> | <b><a href="zx-spectrum-beeper-sound-effects">ZX Spectrum beeper sound effects</a></b><br><sub>by shiru8bit · <a href="https://opengameart.org/content/zx-spectrum-beeper-sound-effects">source</a></sub> |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `sea-and-river-wave-sounds/Vistula/Vistula.mp3` (217.4 MB), from [Sea and river wave sounds](https://opengameart.org/content/sea-and-river-wave-sounds)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
